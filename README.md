@@ -4,6 +4,8 @@ A small Python toolkit and Streamlit app for analysing A/B tests correctly: sani
 three ways to read a result (frequentist, bootstrap, Bayesian), CUPED variance reduction and sequential
 testing. Applied to the **Cookie Cats** mobile game experiment (90,189 players).
 
+**Live app:** https://ab-testing-toolkit-88subarno88.streamlit.app
+
 **Question:** did moving the first gate from level 30 to level 40 change player retention, and can we trust the result?
 
 **Answer:** yes, it hurt. 7-day retention fell from 19.02% to 18.20% (−0.82pp, −4.3%, p = 0.0016,
@@ -78,7 +80,9 @@ dataset. You get:
 Decision rule: SRM at p < 0.001 → investigate. Otherwise ship only if the result is significant, in the good
 direction, and P(treatment better) ≥ 95%.
 
-**Deploy:** push to GitHub, then on [share.streamlit.io](https://share.streamlit.io) pick this repo with
+**Deploy:** the app runs on Streamlit Community Cloud at
+https://ab-testing-toolkit-88subarno88.streamlit.app and redeploys on every push to `main`.
+To deploy your own copy, pick this repo on [share.streamlit.io](https://share.streamlit.io) with
 `streamlit_app.py` as the main file. `requirements.txt` has everything the app needs.
 
 ## Methods in one line each
